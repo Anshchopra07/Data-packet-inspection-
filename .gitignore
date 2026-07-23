@@ -1,0 +1,22 @@
+# Compiles executables
+*.exe
+dpi_engine
+dpi_simple
+
+# PCAP output files
+output*.pcap
+result*.pcap
+filtered.pcap
+
+# Visual Studio / VC++ files
+.vs/
+build/
+install/
+out/
+CMakeSettings.json
+
+# Python cache / virtual envs
+__pycache__/
+*.pyc
+venv/
+.venv/
